@@ -34,7 +34,7 @@
   "author": "Simon Horlick",
   "license": "MIT",
   "dependencies": {
-    "immutable": "^5.0.0-beta.5"
+    "immutable": "^5.1.8"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "^5.1.2",
